@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224531801410",
+    "project_id": "chargeguard-2167d",
+    "storage_bucket": "chargeguard-2167d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224531801410:android:7812bc35e5e944212514db",
+        "android_client_info": {
+          "package_name": "com.chargeguard.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4ppP_eBFzywpob10S8phT6cwXpzDiTyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
